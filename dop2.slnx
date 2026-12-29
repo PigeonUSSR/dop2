@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="dop2/dop2.vcxproj" Id="de18bafa-e5c7-4b11-8c4b-bc28269aee68" />
+</Solution>
